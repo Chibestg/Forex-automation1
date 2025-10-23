@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forex Automation</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(145deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin-bottom: 40px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00b4d8;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2em;
+      padding: 15px 35px;
+      border-radius: 10px;
+      margin: 10px;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn:hover {
+      background: #0077b6;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9em;
+      color: #bbbbbb;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Forex Automation</h1>
+  <a href="https://wa.link/0d2rrl" class="btn" target="_blank" rel="noopener noreferrer">📱 Send WhatsApp Message</a>
+  <a href="https://t.me/+kdE8SWTFKLBmODY0" class="btn" target="_blank" rel="noopener noreferrer">💬 Join Telegram Group</a>
+  
+  <footer>© 2025 Forex Automation. All Rights Reserved.</footer>
+</body>
+</html>
